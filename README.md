@@ -30,6 +30,7 @@ An opinionated list of color tools and resources for data visualization and user
 - [Adobe Color: Contrast Checker](https://color.adobe.com/create/color-contrast-analyzer) Make sure your color choices are as accessible as possible by checking the contrast ratio of your background and text colors.
 - [Color Contrast Checker](https://marijohannessen.github.io/color-contrast-checker/) Simple contrast test with WCAG 2 grades
 - [Color Review](https://color.review) visual color contrast picker with safe zones
+- [Colour Contrast Grid](https://maniruzzamanjubayer.com/tools/color-contrast-grid) Scores every colour pair in a palette against WCAG 2.2, previews each pair in real UI and suggests the nearest passing colour. Free, no sign-up, runs in the browser.
 - [OKLCH Studio Contrast Fix](https://colorise.online/en/contrast) WCAG 2.1 and APCA contrast checker that fixes failing text by changing only OKLCH lightness, so the hue stays.
 - [WhoCanUse](https://www.whocanuse.com/) Who can use this color combination? A simple but powerful contrast checker and color blindness simulator
 
