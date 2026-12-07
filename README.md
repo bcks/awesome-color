@@ -20,6 +20,7 @@ An opinionated list of color tools and resources for data visualization and user
 - [Open Color](https://yeun.github.io/open-color/) A a color scheme for UI design of 12 color-blind safe colors.
 - [OKPalette](https://okpalette.color.pizza) extracts beautiful color palettes from images.
 - [Paletton](http://paletton.com/) Web-based color palette picker.
+- [Play Color by Number](https://playcolorbynumber.com/photo-to-color-by-number) Zero-upload browser OKLab perceptual palette quantizer and photo-to-color-by-number generator (MIT toolkit: [oklab-vector-cbn-kit](https://github.com/soler-yang/oklab-vector-cbn-kit)).
 - [Poline](https://meodai.github.io/poline/) An esoteric color palette generation library
 - [TinyTools Color Palette Generator](https://tinytools-smoky.vercel.app/color-palette/) Free browser-based color palette generator. No signup, runs entirely client-side. Open source.
 - [Viz Palette](https://projects.susielu.com/viz-palette) Born out of a frustration with picking colors for data visualizations. This project is optimized for tweaking, copying, and pasting in and out of JavaScript.
