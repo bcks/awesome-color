@@ -32,6 +32,7 @@ An opinionated list of color tools and resources for data visualization and user
 - [Color Contrast Checker](https://marijohannessen.github.io/color-contrast-checker/) Simple contrast test with WCAG 2 grades
 - [Color Review](https://color.review) visual color contrast picker with safe zones
 - [OKLCH Studio Contrast Fix](https://colorise.online/en/contrast) WCAG 2.1 and APCA contrast checker that fixes failing text by changing only OKLCH lightness, so the hue stays.
+- [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) Browser-local WCAG 2.1/2.2 contrast and translucent overlay compositing calculator with local image pixel sampling for video thumbnails and HTML5 poster frames.
 - [WhoCanUse](https://www.whocanuse.com/) Who can use this color combination? A simple but powerful contrast checker and color blindness simulator
 
 
