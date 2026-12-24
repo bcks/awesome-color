@@ -16,6 +16,7 @@ An opinionated list of color tools and resources for data visualization and user
 - [Data Color Picker](https://learnui.design/tools/data-color-picker.html) A palette generator that picks hues between color endpoints.
 - [DittoTones](https://meodai.github.io/dittoTones/) A mini-library to transform any color into a full color ramp.
 - [Hayk Color Scale Generator](https://hihayk.github.io/scale/) Create and preview color scales.
+- [HexColor Shades Generator](https://z-ax.com/hexcolor/color-shades-generator/) Builds an 11-step shade and tint ramp (50 to 950) from one HEX code, with CSS variables, Tailwind, JSON and SVG export.
 - [Leonardo for Data Viz](https://leonardocolor.io/scales.html) Create sequential, diverging, or qualitative scales
 - [Open Color](https://yeun.github.io/open-color/) A a color scheme for UI design of 12 color-blind safe colors.
 - [OKPalette](https://okpalette.color.pizza) extracts beautiful color palettes from images.
